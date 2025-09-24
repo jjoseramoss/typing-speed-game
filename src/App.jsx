@@ -2,6 +2,8 @@ import React, { useState, useEffect } from "react";
 import SpeedTypingGame from "./components/SpeedTypingGame";
 import NavBar from "./components/NavBar";
 
+import './App.css'
+
 const App = () => {
   const [quoteObject, setQuoteObject] = useState(null);
   const [error, setError] = useState(null);
