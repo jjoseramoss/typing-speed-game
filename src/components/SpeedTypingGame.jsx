@@ -91,9 +91,10 @@ const SpeedTypingGame = ( { quote, character, anime }) => {
           {/* create input field inside the text */}
           <input type="text" className="input-field opacity-0 -z-999 position-absolute" ref={inputRef} onChange={handleChange}/>
           {
-            quote.split("").map((char, index) => (
+            
+            quote.length >= 1 ? quote.split("").map((char, index) => (
               <span className={`char ${index === charIndex ? " border-b border-blue-500 " : ""} ${correctWrong[index]} text-4xl`} ref={(e) => charRefs.current[index] = e}>{char}</span>
-            ))
+            )) : <p>Hello</p>
           }
           {/* <h2 className="text-4xl"><span className="bg-custom-highlightblue">{typed}</span>{notTyped}</h2> */}
           <p className="text-right">Character: {character}</p>
